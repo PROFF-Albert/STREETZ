@@ -1,23 +1,117 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>StreetzHaveNoName</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreetzHaveNoName</title>
+    <link rel="stylesheet" href="streetz.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782752098/ChatGPT_Image_Jun_29_2026_04_53_31_PM_eebw9o.png" alt="SHNN Logo">
+            <h3>SHNN</h3>
+            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="">Collection</a></li>
+                <li><a href="">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <body>
-        <header>
-            <nav>
-                <h3> SHNN </h3>
-                <h3></h3>
-                <ul>
+    <main>
+        
+        <section class="shop-hero">
+            <div class="hero-content">
+                <h1>SHOP</h1>
+                <p>Premium Streetwear built for the streets.</p>
+                <button>SHOP NEW DROPS</button>
+            </div>
+        </section>
 
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="shop.html">Shop </a></li>
-                    <li><a href="">Cart</a></li>
+        
+        <div class="category-filters">
+            <button class="active">All</button>
+            <button>T-Shirts</button>
+            <button>Hoodies</button>
+            <button>Male Crop Tees</button>
+            <button>Female Crop Tees</button>
+            <button>Tank Tees</button>
+        </div>
 
-                </ul>
-            </nav>
-        </header>
-    </body>
+        
+        <div class="search-sort">
+            <input type="text" placeholder="Search products…">
+            <select>
+                <option value="newest">Newest</option>
+                <option value="featured">Featured</option>
+                <option value="bestselling">Best Selling</option>
+                <option value="price-low">Price: Low → High</option>
+                <option value="price-high">Price: High → Low</option>
+                <option value="az">Alphabetical: A–Z</option>
+                <option value="za">Alphabetical: Z–A</option>
+            </select>
+        </div>
+
+        
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png" alt="Product">
+                <button>Add To Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png" alt="Product">
+                <button>Add To Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png" alt="Product">
+                <button>Add To Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png" alt="Product">
+                <button>Add To Cart</button>
+            </div>
+        </div>
+
+        
+        <section class="newsletter">
+            <div>
+                <h3>JOIN THE COMMUNITY</h3>
+                <p>Get early access to new collections and exclusive offers from the store.</p>
+            </div>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Enter your email address">
+                <button>JOIN</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 StreetzHaveNoName</p>
+        <div>
+            <li><a href="">Privacy Policy</a></li>
+        </div>
+        <div>
+            <li><a href="">Terms &amp; Conditions</a></li>
+        </div>
+        <div>
+            <li><a href="">Shipping &amp; Returns</a></li>
+        </div>
+    </footer>
+
+    <script>
+        const toggle = document.querySelector('.menu-toggle');
+        const navUl = document.querySelector('nav ul');
+        toggle.addEventListener('click', () => navUl.classList.toggle('active'));
+
+        document.querySelectorAll('.category-filters button').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.category-filters button').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+            });
+        });
+    </script>
+</body>
 </html>

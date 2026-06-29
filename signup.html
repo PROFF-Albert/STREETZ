@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreetzHaveNoName</title>
+    <link rel="stylesheet" href="streetz.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782752098/ChatGPT_Image_Jun_29_2026_04_53_31_PM_eebw9o.png" alt="SHNN Logo">
+            <h3>SHNN</h3>
+            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="">Collection</a></li>
+                <li><a href="">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <form>
+                <h3>Join SHNN</h3>
+                <p>CREATE YOUR ACCOUNT</p>
+
+                <div>
+                    <label for="firstname">First Name</label>
+                    <input type="text" id="firstname" placeholder="Kofi">
+                </div>
+
+                <div>
+                    <label for="lastname">Last Name</label>
+                    <input type="text" id="lastname" placeholder="Adam">
+                </div>
+
+                <div>
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email…">
+                </div>
+
+                <div>
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Create a password">
+                </div>
+
+                <div>
+                    <label for="confirmpassword">Confirm Password</label>
+                    <input type="password" id="confirmpassword" placeholder="Repeat your password">
+                </div>
+
+                <button type="submit">SIGN UP</button>
+
+                <p class="or-divider">───────── OR ─────────</p>
+
+                <div class="btn-full">
+                    <button type="button">Continue With Google</button>
+                </div>
+
+                <p class="form-footer">Already have an account? <a href="login.html">Login</a></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 StreetzHaveNoName</p>
+        <div><li><a href="">Privacy Policy</a></li></div>
+        <div><li><a href="">Terms &amp; Conditions</a></li></div>
+        <div><li><a href="">Shipping &amp; Returns</a></li></div>
+    </footer>
+
+    <script>
+        const toggle = document.querySelector('.menu-toggle');
+        const navUl = document.querySelector('nav ul');
+        toggle.addEventListener('click', () => navUl.classList.toggle('active'));
+    </script>
+</body>
+</html>
