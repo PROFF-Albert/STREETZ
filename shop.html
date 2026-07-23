@@ -1,28 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>StreetzHaveNoName</title>
+    <link rel="icon" type="image/svg+xml"
+        href="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1784721268/IMG_4842_lf10gw.jpg">
     <link rel="stylesheet" href="streetz.css">
+    <link rel="stylesheet" href="page-transition.css">
 </head>
+
 <body>
     <header>
         <nav>
-            <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782752098/ChatGPT_Image_Jun_29_2026_04_53_31_PM_eebw9o.png" alt="SHNN Logo">
-            <h3>SHNN</h3>
+            <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1784721268/IMG_4842_lf10gw.jpg" alt="SHNN Logo">
+
+
             <button class="menu-toggle" aria-label="Toggle menu">☰</button>
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="shop.html">Shop</a></li>
                 <li><a href="collection.html">Collection</a></li>
-                <li><a href="">Cart</a></li>
+                <li><a href="cart.html">Cart <span data-cart-count class="nav-cart-badge"></span></a></li>
+                <li><a href="login.html">Login</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        
+
         <section class="shop-hero">
             <div class="hero-content">
                 <h1>SHOP</h1>
@@ -31,7 +38,7 @@
             </div>
         </section>
 
-        
+
         <div class="category-filters">
             <button class="active">All</button>
             <button>T-Shirts</button>
@@ -41,7 +48,7 @@
             <button>Tank Tees</button>
         </div>
 
-        
+
         <div class="search-sort">
             <input type="text" placeholder="Search products…">
             <select>
@@ -55,36 +62,41 @@
             </select>
         </div>
 
-        
+
         <div class="product-grid">
-            <div class="product-card">
-                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png" alt="Product">
+            <div class="product-card" data-id="tee-classic-black" data-name="Classic Tee — Black" data-price="180">
+                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png"
+                    alt="Product">
                 <button>Add To Cart</button>
             </div>
-            <div class="product-card">
-                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png" alt="Product">
+            <div class="product-card" data-id="tee-classic-bone" data-name="Classic Tee — Bone" data-price="180">
+                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png"
+                    alt="Product">
                 <button>Add To Cart</button>
             </div>
-            <div class="product-card">
-                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png" alt="Product">
+            <div class="product-card" data-id="crop-tee-market" data-name="Night Market Crop Tee" data-price="220">
+                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png"
+                    alt="Product">
                 <button>Add To Cart</button>
             </div>
-            <div class="product-card">
-                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png" alt="Product">
+            <div class="product-card" data-id="hoodie-overcast" data-name="Overcast Hoodie" data-price="420">
+                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png"
+                    alt="Product">
                 <button>Add To Cart</button>
             </div>
         </div>
 
-        
-        <section class="newsletter">
+
+        <section class="newsletter" aria-label="Newsletter signup">
             <div>
-                <h3>JOIN THE COMMUNITY</h3>
-                <p>Get early access to new collections and exclusive offers from the store.</p>
+                <h3>Join The Community</h3>
+                <p>Early access to drops &amp; exclusive offers.</p>
             </div>
-            <div class="newsletter-form">
-                <input type="email" placeholder="Enter your email address">
-                <button>JOIN</button>
-            </div>
+            <form class="newsletter-form"
+                onsubmit="event.preventDefault(); this.querySelector('button').textContent='✓ Added'; setTimeout(()=>this.querySelector('button').textContent='Join',1600);">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit">Join</button>
+            </form>
         </section>
     </main>
 
@@ -101,6 +113,7 @@
         </div>
     </footer>
 
+    <script src="cart.js"></script>
     <script>
         const toggle = document.querySelector('.menu-toggle');
         const navUl = document.querySelector('nav ul');
@@ -112,6 +125,25 @@
                 btn.classList.add('active');
             });
         });
+
+        document.querySelectorAll('.product-card').forEach(card => {
+            const btn = card.querySelector('button');
+            btn.addEventListener('click', () => {
+                SHNNCart.addItem({
+                    id: card.dataset.id,
+                    name: card.dataset.name,
+                    price: parseFloat(card.dataset.price),
+                    image: card.querySelector('img').src,
+                });
+                const original = btn.textContent;
+                btn.textContent = 'Added ✓';
+                setTimeout(() => { btn.textContent = original; }, 1200);
+            });
+        });
     </script>
+    <script src="scroll-effects.js" defer></script>
+    <script src="page-transition.js" defer></script>
+    <script>(function () { function c() { var b = a.contentDocument || a.contentWindow.document; if (b) { var d = b.createElement('script'); d.innerHTML = "window.__CF$cv$params={r:'a1f2c528aa8aee03',t:'MTc4NDcyNjcxMw=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);"; b.getElementsByTagName('head')[0].appendChild(d) } } if (document.body) { var a = document.createElement('iframe'); a.height = 1; a.width = 1; a.style.position = 'absolute'; a.style.top = 0; a.style.left = 0; a.style.border = 'none'; a.style.visibility = 'hidden'; document.body.appendChild(a); if ('loading' !== document.readyState) c(); else if (window.addEventListener) document.addEventListener('DOMContentLoaded', c); else { var e = document.onreadystatechange || function () { }; document.onreadystatechange = function (b) { e(b); 'loading' !== document.readyState && (document.onreadystatechange = e, c()) } } } })();</script>
 </body>
+
 </html>

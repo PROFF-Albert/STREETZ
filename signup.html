@@ -1,21 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>StreetzHaveNoName</title>
+    <link rel="icon" type="image/svg+xml"
+        href="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1784721268/IMG_4842_lf10gw.jpg">
     <link rel="stylesheet" href="streetz.css">
+    <link rel="stylesheet" href="page-transition.css">
 </head>
+
 <body>
     <header>
         <nav>
-            <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782752098/ChatGPT_Image_Jun_29_2026_04_53_31_PM_eebw9o.png" alt="SHNN Logo">
-            <h3>SHNN</h3>
+            <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1784726027/ChatGPT_Image_Jul_22_2026_01_12_54_PM_j91xvw.png" alt="SHNN Logo">
+            
             <button class="menu-toggle" aria-label="Toggle menu">☰</button>
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="shop.html">Shop</a></li>
-                <li><a href="">Collection</a></li>
+                <li><a href="collection.html">Collection</a></li>
                 <li><a href="">About</a></li>
             </ul>
         </nav>
@@ -67,9 +72,15 @@
 
     <footer>
         <p>&copy; 2026 StreetzHaveNoName</p>
-        <div><li><a href="">Privacy Policy</a></li></div>
-        <div><li><a href="">Terms &amp; Conditions</a></li></div>
-        <div><li><a href="">Shipping &amp; Returns</a></li></div>
+        <div>
+            <li><a href="">Privacy Policy</a></li>
+        </div>
+        <div>
+            <li><a href="">Terms &amp; Conditions</a></li>
+        </div>
+        <div>
+            <li><a href="">Shipping &amp; Returns</a></li>
+        </div>
     </footer>
 
     <script>
@@ -77,5 +88,8 @@
         const navUl = document.querySelector('nav ul');
         toggle.addEventListener('click', () => navUl.classList.toggle('active'));
     </script>
+    <script src="scroll-effects.js" defer></script>
+    <script src="page-transition.js" defer></script>
 </body>
+
 </html>

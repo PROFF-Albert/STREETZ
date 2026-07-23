@@ -5,12 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin</title>
+    <link rel="icon" type="image/svg+xml"
+        href="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1784721268/IMG_4842_lf10gw.jpg">
     <link rel="stylesheet" href="streetz.css">
 </head>
 
 <body class="admin-body">
 
-    
+
     <aside class="admin-sidebar">
         <div class="sidebar-brand">
 
@@ -29,31 +31,31 @@
                     </a>
                 </li>
                 <li>
-                    <a href="#">
+                    <a href="admin-orders.html">
 
                         <span>Orders</span>
                     </a>
                 </li>
                 <li>
-                    <a href="#">
+                    <a href="admin-customers.html">
 
                         <span>Customers</span>
                     </a>
                 </li>
                 <li>
-                    <a href="#">
+                    <a href="admin-analytics.html">
 
                         <span>Analytics</span>
                     </a>
                 </li>
                 <li>
-                    <a href="collection.html">
+                    <a href="#collection.html">
 
                         <span>Collection</span>
                     </a>
                 </li>
                 <li>
-                    <a href="#">
+                    <a href="admin-settings.html">
 
                         <span>Settings</span>
                     </a>
@@ -64,7 +66,7 @@
         <div class="sidebar-footer">
             <button class="nav-logout">Logout</button>
             <div class="admin-user">
-                <div class="user-avatar">A</div>
+                
                 <div>
                     <strong>Admin User</strong>
                     <span>admin@streetzhavenoname.com</span>
@@ -73,10 +75,10 @@
         </div>
     </aside>
 
-    
+
     <div class="admin-content">
 
-        
+
         <header class="admin-header-bar">
             <div class="header-left">
                 <button class="menu-toggle" aria-label="Toggle menu">☰</button>
@@ -188,7 +190,7 @@
 
             </div>
 
-        
+
             <div class="admin-card full-width">
                 <div class="admin-card-header">
                     <h4>Product Inventory</h4>
@@ -224,7 +226,7 @@
     </div>
 
     <script>
-        
+
         const toggle = document.querySelector('.menu-toggle');
         const sidebar = document.querySelector('.admin-sidebar');
 
@@ -234,7 +236,7 @@
             });
         }
 
-        
+
         document.querySelectorAll('.status').forEach(el => {
             el.addEventListener('click', () => {
                 if (el.classList.contains('delivered')) {
@@ -253,7 +255,7 @@
             });
         });
 
-        
+
         const searchInput = document.querySelector('.admin-search');
         if (searchInput) {
             searchInput.addEventListener('input', function () {
@@ -268,13 +270,14 @@
             });
         }
 
-        
+
         document.addEventListener('click', function (e) {
             if (window.innerWidth <= 900 && sidebar && !sidebar.contains(e.target) && !toggle.contains(e.target)) {
                 sidebar.classList.remove('active');
             }
         });
     </script>
+    <script src="scroll-effects.js" defer></script>
 </body>
 
 </html>

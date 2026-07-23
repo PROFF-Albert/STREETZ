@@ -1,33 +1,162 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Streetz Have No Name</title>
-        <link rel="stylesheet" href="streetz.css">
-    </head>
-    <body>
-        <header>
-            <nav>
-                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782752098/ChatGPT_Image_Jun_29_2026_04_53_31_PM_eebw9o.png"
-                    alt="SHNN Logo">
-                <h3>SHNN</h3>
-                <button class="menu-toggle" aria-label="Toggle menu">☰</button>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="shop.html">Shop</a></li>
-                    <li><a href="collection.html">Collection</a></li>
-                    <li><a href="cart.html">Cart</a></li>
-                </ul>
-            </nav>
-        </header>
-        <main>
-            <section>
-                <div>
-                    <h3>SHOPPPING CART </h3>
-                    <p><a href="collection.html">CONTINUE SHOPPING </a></p>
-                </div>
-            </section>
-        </main>
-    </body>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Streetz Have No Name</title>
+    <link rel="icon" type="image/svg+xml"
+        href="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1784721268/IMG_4842_lf10gw.jpg">
+    <link rel="stylesheet" href="streetz.css">
+    <link rel="stylesheet" href="page-transition.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1784726027/ChatGPT_Image_Jul_22_2026_01_12_54_PM_j91xvw.png" alt="SHNN Logo">
+            
+            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="collection.html">Collection</a></li>
+                <li><a href="cart.html">Cart <span data-cart-count class="nav-cart-badge"></span></a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="cart-section">
+            <div class="cart-heading">
+                <h3>SHOPPING CART</h3>
+                <p><a href="collection.html">CONTINUE SHOPPING</a></p>
+            </div>
+
+            <div id="cartLayout" class="cart-layout">
+               
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <h4>Shop</h4>
+            <li><a href="shop.html">All Products</a></li>
+            <li><a href="shop.html">New Arrivals</a></li>
+            <li><a href="shop.html">Best Sellers</a></li>
+            <li><a href="collection.html">Collection</a></li>
+        </div>
+        <div>
+            <h4>Support</h4>
+            <li><a href="">Contact</a></li>
+            <li><a href="">FAQ</a></li>
+            <li><a href="">Shipping</a></li>
+            <li><a href="">Returns</a></li>
+        </div>
+        <div>
+            <h4>Company</h4>
+            <li><a href="">About</a></li>
+            <li><a href="">Privacy Policy</a></li>
+            <li><a href="">Terms</a></li>
+        </div>
+        <div>
+            <h4>Social</h4>
+            <li><a href="">Instagram</a></li>
+            <li><a href="">TikTok</a></li>
+        </div>
+        <p>&copy; 2026 StreetzHaveNoName</p>
+    </footer>
+
+    <script src="cart.js"></script>
+    <script>
+        const toggle = document.querySelector('.menu-toggle');
+        const navUl = document.querySelector('nav ul');
+        toggle.addEventListener('click', () => navUl.classList.toggle('active'));
+
+        const layout = document.getElementById('cartLayout');
+        const fmt = (n) => `GH₵${n.toFixed(2)}`;
+
+        function render() {
+            const cart = SHNNCart.getCart();
+
+            if (cart.length === 0) {
+                layout.innerHTML = `
+                        <div class="cart-empty">
+                            <h4>Your cart is empty</h4>
+                            <p>Nothing in here yet — go find something worth wearing.</p>
+                            <a href="collection.html"><button>Browse The Collection</button></a>
+                        </div>
+                    `;
+                return;
+            }
+
+            const rows = cart.map(item => `
+                    <div class="cart-item" data-id="${item.id}">
+                        <img src="${item.image}" alt="${item.name}">
+                        <div class="cart-item-info">
+                            <h4>${item.name}</h4>
+                            <p class="cart-item-price">${fmt(item.price)}</p>
+                        </div>
+                        <div class="qty-control">
+                            <button type="button" class="qty-btn" data-action="dec" aria-label="Decrease quantity">−</button>
+                            <span class="qty-value">${item.qty}</span>
+                            <button type="button" class="qty-btn" data-action="inc" aria-label="Increase quantity">+</button>
+                        </div>
+                        <p class="cart-item-subtotal">${fmt(item.price * item.qty)}</p>
+                        <button type="button" class="cart-remove" data-action="remove" aria-label="Remove item">✕</button>
+                    </div>
+                `).join('');
+
+            const total = SHNNCart.getTotal();
+
+            layout.innerHTML = `
+                    <div class="cart-items">${rows}</div>
+                    <aside class="cart-summary">
+                        <h4>Order Summary</h4>
+                        <div class="summary-row">
+                            <span>Subtotal</span>
+                            <span>${fmt(total)}</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping</span>
+                            <span>Calculated at checkout</span>
+                        </div>
+                        <div class="summary-row summary-total">
+                            <span>Total</span>
+                            <span>${fmt(total)}</span>
+                        </div>
+                        <button type="button" id="checkoutBtn">Checkout</button>
+                        <button type="button" id="clearCartBtn" class="btn-secondary">Clear Cart</button>
+                    </aside>
+                `;
+
+            document.getElementById('checkoutBtn').addEventListener('click', () => {
+                alert('Checkout is not wired up yet — coming soon.');
+            });
+            document.getElementById('clearCartBtn').addEventListener('click', () => {
+                SHNNCart.clearCart();
+            });
+        }
+
+        layout.addEventListener('click', (e) => {
+            const btn = e.target.closest('button[data-action]');
+            if (!btn) return;
+            const row = e.target.closest('.cart-item');
+            const id = row.dataset.id;
+            const cart = SHNNCart.getCart();
+            const item = cart.find(i => i.id === id);
+            if (!item) return;
+
+            if (btn.dataset.action === 'inc') SHNNCart.setQty(id, item.qty + 1);
+            if (btn.dataset.action === 'dec') SHNNCart.setQty(id, item.qty - 1);
+            if (btn.dataset.action === 'remove') SHNNCart.removeItem(id);
+        });
+
+        window.addEventListener('shnn-cart-updated', render);
+        render();
+    </script>
+    <script src="scroll-effects.js" defer></script>
+    <script src="page-transition.js" defer></script>
+</body>
+
 </html>

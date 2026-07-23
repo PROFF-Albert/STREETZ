@@ -1,31 +1,173 @@
 <!DOCTYPE html>
 <html>
 
-        <head>
-            <meta charset="UTF-8">
-            <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <title>Streetz Have No Name</title>
-            <link rel="stylesheet" href="streetz.css">
-        </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Streetz Have No Name</title>
+    <link rel="icon" type="image/svg+xml"
+        href="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1784721268/IMG_4842_lf10gw.jpg">
+    <link rel="stylesheet" href="streetz.css">
+    <link rel="stylesheet" href="page-transition.css">
+</head>
 
-        <body>
-            <header>
-                <nav>
-                    <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782752098/ChatGPT_Image_Jun_29_2026_04_53_31_PM_eebw9o.png"
-                        alt="SHNN Logo">
-                    <h3>SHNN</h3>
-                    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="shop.html">Shop</a></li>
-                        <li><a href="collection.html">Collection</a></li>
-                        <li><a href="cart.html">Cart</a></li>
-                    </ul>
-                </nav>
-            </header>
-            <main>
-                
-            </main>
-        </body>
+<body>
+    <header>
+        <nav>
+            <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1784721268/IMG_4842_lf10gw.jpg"
+                alt="SHNN Logo">
 
-</html
+            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="collection.html">Collection</a></li>
+                <li><a href="cart.html">Cart <span data-cart-count class="nav-cart-badge"></span></a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+        <section class="lookbook-hero">
+            <div class="lookbook-hero-copy">
+                <span class="lookbook-eyebrow">Drop 002 — Harmattan Season</span>
+                <h1>Concrete &amp; Dust</h1>
+                <p>A capsule built for the stretch between rainy seasons — heavier fabrics, deeper tones, pieces that
+                    hold up when the city gets loud.</p>
+            </div>
+        </section>
+
+        <section class="lookbook-story">
+            <figure>
+                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png"
+                    alt="Look 01">
+            </figure>
+            <div class="lookbook-story-copy">
+                <span class="lookbook-tag">Look 01</span>
+                <h3>The Overcast Set</h3>
+                <p>Oversized fits in washed charcoal, made to layer as the temperature drops. Built from heavyweight
+                    cotton that only gets better with wear.</p>
+                <div class="lookbook-look-items">
+                    <div class="look-item-row">
+                        <span>Overcast Hoodie</span>
+                        <span>GH₵420</span>
+                        <button type="button">Add To Cart</button>
+                    </div>
+                    <div class="look-item-row">
+                        <span>Dust Cargo Pant</span>
+                        <span>GH₵380</span>
+                        <button type="button">Add To Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="lookbook-story reverse">
+            <figure>
+                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png"
+                    alt="Look 02">
+            </figure>
+            <div class="lookbook-story-copy">
+                <span class="lookbook-tag">Look 02</span>
+                <h3>Night Market Tee</h3>
+                <p>A cropped silhouette designed for movement — market runs, late sessions, the walk home. Soft-washed
+                    jersey with a stitched SHNN emblem.</p>
+                <div class="lookbook-look-items">
+                    <div class="look-item-row">
+                        <span>Night Market Crop Tee</span>
+                        <span>GH₵220</span>
+                        <button type="button">Add To Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h4>More From The Drop</h4>
+            <div class="lookbook-strip">
+                <figure>
+                    <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597671/ChatGPT_Image_Jun_26_2026_08_36_16_PM_kon6rq.png"
+                        alt="Detail shot">
+                    <figcaption>Tank Tee — Bone</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png"
+                        alt="Detail shot">
+                    <figcaption>Overcast Hoodie — Charcoal</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png"
+                        alt="Detail shot">
+                    <figcaption>Night Market Crop Tee</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="newsletter" aria-label="Newsletter signup">
+            <div>
+                <h3>Never Miss A Drop</h3>
+                <p>Early access to collections &amp; exclusive offers.</p>
+            </div>
+            <form class="newsletter-form"
+                onsubmit="event.preventDefault(); this.querySelector('button').textContent='✓ Added'; setTimeout(()=>this.querySelector('button').textContent='Join',1600);">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit">Join</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <div>
+            <h4>Shop</h4>
+            <li><a href="shop.html">All Products</a></li>
+            <li><a href="shop.html">New Arrivals</a></li>
+            <li><a href="shop.html">Best Sellers</a></li>
+            <li><a href="collection.html">Collection</a></li>
+        </div>
+        <div>
+            <h4>Support</h4>
+            <li><a href="">Contact</a></li>
+            <li><a href="">FAQ</a></li>
+            <li><a href="">Shipping</a></li>
+            <li><a href="">Returns</a></li>
+        </div>
+        <div>
+            <h4>Company</h4>
+            <li><a href="">About</a></li>
+            <li><a href="">Privacy Policy</a></li>
+            <li><a href="">Terms</a></li>
+        </div>
+        <div>
+            <h4>Social</h4>
+            <li><a href="">Instagram</a></li>
+            <li><a href="">TikTok</a></li>
+        </div>
+        <p>&copy; 2026 StreetzHaveNoName</p>
+    </footer>
+
+    <script src="cart.js"></script>
+    <script>
+        const toggle = document.querySelector('.menu-toggle');
+        const navUl = document.querySelector('nav ul');
+        toggle.addEventListener('click', () => navUl.classList.toggle('active'));
+
+        document.querySelectorAll('.look-item-row button').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const row = btn.closest('.look-item-row');
+                const name = row.querySelector('span:first-child').textContent;
+                const priceText = row.querySelector('span:last-child').textContent;
+                const price = parseFloat(priceText.replace(/[^\d.]/g, ''));
+                const image = btn.closest('.lookbook-story').querySelector('figure img').src;
+                SHNNCart.addItem({ id: name, name, price, image });
+                btn.textContent = 'Added ✓';
+                setTimeout(() => { btn.textContent = 'Add To Cart'; }, 1200);
+            });
+        });
+    </script>
+    <script src="scroll-effects.js" defer></script>
+    <script src="page-transition.js" defer></script>
+    <script>(function () { function c() { var b = a.contentDocument || a.contentWindow.document; if (b) { var d = b.createElement('script'); d.innerHTML = "window.__CF$cv$params={r:'a1f2c5939f94ee03',t:'MTc4NDcyNjczMA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);"; b.getElementsByTagName('head')[0].appendChild(d) } } if (document.body) { var a = document.createElement('iframe'); a.height = 1; a.width = 1; a.style.position = 'absolute'; a.style.top = 0; a.style.left = 0; a.style.border = 'none'; a.style.visibility = 'hidden'; document.body.appendChild(a); if ('loading' !== document.readyState) c(); else if (window.addEventListener) document.addEventListener('DOMContentLoaded', c); else { var e = document.onreadystatechange || function () { }; document.onreadystatechange = function (b) { e(b); 'loading' !== document.readyState && (document.onreadystatechange = e, c()) } } } })();</script>
+</body>
+
+</html>
