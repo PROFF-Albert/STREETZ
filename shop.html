@@ -32,21 +32,29 @@
 
         <section class="shop-hero">
             <div class="hero-content">
-                <h1>SHOP</h1>
-                <p>Premium Streetwear built for the streets.</p>
-                <button>SHOP NEW DROPS</button>
+                <span class="hero-kicker">All Products / New Season</span>
+                <h1>Shop The Edit</h1>
+                <p>Premium streetwear built for the streets, with sharper essentials, layered outerwear, and clean utility pieces.</p>
+                <a href="collection.html"><button>View Lookbook</button></a>
             </div>
         </section>
 
 
-        <div class="category-filters">
-            <button class="active">All</button>
-            <button>T-Shirts</button>
-            <button>Hoodies</button>
-            <button>Male Crop Tees</button>
-            <button>Female Crop Tees</button>
-            <button>Tank Tees</button>
-        </div>
+        <section class="shop-toolbar">
+            <div class="shop-toolbar-copy">
+                <span class="highlight-label">Browse</span>
+                <h4 class="shop-toolbar-title">Essentials, graphics, and layering pieces</h4>
+                <p>Use filters to explore the current range and find the fit that works for your rotation.</p>
+            </div>
+            <div class="category-filters">
+                <button class="active">All</button>
+                <button>T-Shirts</button>
+                <button>Hoodies</button>
+                <button>Male Crop Tees</button>
+                <button>Female Crop Tees</button>
+                <button>Tank Tees</button>
+            </div>
+        </section>
 
 
         <div class="search-sort">
@@ -67,22 +75,66 @@
             <div class="product-card" data-id="tee-classic-black" data-name="Classic Tee — Black" data-price="180">
                 <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png"
                     alt="Product">
-                <button>Add To Cart</button>
+                <div class="product-card-body">
+                    <div class="product-copy">
+                        <span class="product-label">Core Essential</span>
+                        <h5>Classic Tee — Black</h5>
+                        <p>Heavyweight everyday tee with a roomy fit.</p>
+                    </div>
+                    <div class="product-meta-row">
+                        <span class="product-price">R180</span>
+                        <span class="product-tag">Relaxed Fit</span>
+                    </div>
+                    <button>Add To Cart</button>
+                </div>
             </div>
             <div class="product-card" data-id="tee-classic-bone" data-name="Classic Tee — Bone" data-price="180">
                 <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png"
                     alt="Product">
-                <button>Add To Cart</button>
+                <div class="product-card-body">
+                    <div class="product-copy">
+                        <span class="product-label">Neutral Tone</span>
+                        <h5>Classic Tee — Bone</h5>
+                        <p>Clean colourway made for light layering.</p>
+                    </div>
+                    <div class="product-meta-row">
+                        <span class="product-price">R180</span>
+                        <span class="product-tag">Core</span>
+                    </div>
+                    <button>Add To Cart</button>
+                </div>
             </div>
             <div class="product-card" data-id="crop-tee-market" data-name="Night Market Crop Tee" data-price="220">
                 <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png"
                     alt="Product">
-                <button>Add To Cart</button>
+                <div class="product-card-body">
+                    <div class="product-copy">
+                        <span class="product-label">Graphic Drop</span>
+                        <h5>Night Market Crop Tee</h5>
+                        <p>Shorter cut with a sharper visual hit.</p>
+                    </div>
+                    <div class="product-meta-row">
+                        <span class="product-price">R220</span>
+                        <span class="product-tag">Statement</span>
+                    </div>
+                    <button>Add To Cart</button>
+                </div>
             </div>
             <div class="product-card" data-id="hoodie-overcast" data-name="Overcast Hoodie" data-price="420">
                 <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png"
                     alt="Product">
-                <button>Add To Cart</button>
+                <div class="product-card-body">
+                    <div class="product-copy">
+                        <span class="product-label">Outer Layer</span>
+                        <h5>Overcast Hoodie</h5>
+                        <p>Oversized fleece layer for colder evenings.</p>
+                    </div>
+                    <div class="product-meta-row">
+                        <span class="product-price">R420</span>
+                        <span class="product-tag">Heavyweight</span>
+                    </div>
+                    <button>Add To Cart</button>
+                </div>
             </div>
         </div>
 
@@ -143,7 +195,6 @@
     </script>
     <script src="scroll-effects.js" defer></script>
     <script src="page-transition.js" defer></script>
-    <script>(function () { function c() { var b = a.contentDocument || a.contentWindow.document; if (b) { var d = b.createElement('script'); d.innerHTML = "window.__CF$cv$params={r:'a1f2c528aa8aee03',t:'MTc4NDcyNjcxMw=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);"; b.getElementsByTagName('head')[0].appendChild(d) } } if (document.body) { var a = document.createElement('iframe'); a.height = 1; a.width = 1; a.style.position = 'absolute'; a.style.top = 0; a.style.left = 0; a.style.border = 'none'; a.style.visibility = 'hidden'; document.body.appendChild(a); if ('loading' !== document.readyState) c(); else if (window.addEventListener) document.addEventListener('DOMContentLoaded', c); else { var e = document.onreadystatechange || function () { }; document.onreadystatechange = function (b) { e(b); 'loading' !== document.readyState && (document.onreadystatechange = e, c()) } } } })();</script>
 </body>
 
 </html>
