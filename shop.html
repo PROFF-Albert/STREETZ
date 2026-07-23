@@ -9,96 +9,164 @@
 <body>
     <header>
         <nav>
-            <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782752098/ChatGPT_Image_Jun_29_2026_04_53_31_PM_eebw9o.png" alt="SHNN Logo">
-            <h3>SHNN</h3>
+            <a class="brand" href="index.html">
+                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782752098/ChatGPT_Image_Jun_29_2026_04_53_31_PM_eebw9o.png" alt="SHNN Logo">
+                <div>
+                    <span>Streetz Have No Name</span>
+                    <h3>SHNN</h3>
+                </div>
+            </a>
             <button class="menu-toggle" aria-label="Toggle menu">☰</button>
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="shop.html">Shop</a></li>
-                <li><a href="">Collection</a></li>
-                <li><a href="">Cart</a></li>
+                <li><a class="active" href="shop.html">Shop</a></li>
+                <li><a href="#catalog">Collection</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a class="nav-cta" href="signup.html">Join Now</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        
         <section class="shop-hero">
             <div class="hero-content">
-                <h1>SHOP</h1>
-                <p>Premium Streetwear built for the streets.</p>
-                <button>SHOP NEW DROPS</button>
+                <p class="eyebrow">Fresh Weekly Rotation</p>
+                <h1>Shop the latest SHNN drops.</h1>
+                <p>Explore heavyweight tees, hoodies, and elevated staples designed to anchor every fit.</p>
+                <a class="btn-link" href="#catalog">Browse Collection</a>
             </div>
         </section>
 
-        
-        <div class="category-filters">
-            <button class="active">All</button>
-            <button>T-Shirts</button>
-            <button>Hoodies</button>
-            <button>Male Crop Tees</button>
-            <button>Female Crop Tees</button>
-            <button>Tank Tees</button>
-        </div>
+        <section id="catalog">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Catalog</p>
+                    <h2>Find your next uniform</h2>
+                </div>
+                <p class="catalog-summary">12 styles live now with relaxed fits, premium fabric weights, and clean finishing.</p>
+            </div>
 
-        
-        <div class="search-sort">
-            <input type="text" placeholder="Search products…">
-            <select>
-                <option value="newest">Newest</option>
-                <option value="featured">Featured</option>
-                <option value="bestselling">Best Selling</option>
-                <option value="price-low">Price: Low → High</option>
-                <option value="price-high">Price: High → Low</option>
-                <option value="az">Alphabetical: A–Z</option>
-                <option value="za">Alphabetical: Z–A</option>
-            </select>
-        </div>
+            <div class="category-filters">
+                <button class="active">All</button>
+                <button>T-Shirts</button>
+                <button>Hoodies</button>
+                <button>Crop Tees</button>
+                <button>Tank Tees</button>
+                <button>Accessories</button>
+            </div>
 
-        
-        <div class="product-grid">
-            <div class="product-card">
-                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png" alt="Product">
-                <button>Add To Cart</button>
+            <div class="search-sort">
+                <input type="text" placeholder="Search products, fits, and colors">
+                <select>
+                    <option value="newest">Newest</option>
+                    <option value="featured">Featured</option>
+                    <option value="bestselling">Best Selling</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="az">Alphabetical: A-Z</option>
+                    <option value="za">Alphabetical: Z-A</option>
+                </select>
             </div>
-            <div class="product-card">
-                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png" alt="Product">
-                <button>Add To Cart</button>
-            </div>
-            <div class="product-card">
-                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png" alt="Product">
-                <button>Add To Cart</button>
-            </div>
-            <div class="product-card">
-                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png" alt="Product">
-                <button>Add To Cart</button>
-            </div>
-        </div>
 
-        
+            <div class="product-grid">
+                <article class="product-card">
+                    <span class="product-badge">New</span>
+                    <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png" alt="Black oversized graphic t-shirt">
+                    <div class="product-meta">
+                        <p class="product-topline">Heavyweight Tee</p>
+                        <h3>Midnight District Graphic</h3>
+                        <p class="product-description">Relaxed silhouette with bold chest graphic and structured drape.</p>
+                        <div class="price-row">
+                            <span>$48</span>
+                            <button type="button">Add To Cart</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <span class="product-badge">Best Seller</span>
+                    <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png" alt="Cream hoodie with streetwear styling">
+                    <div class="product-meta">
+                        <p class="product-topline">Essential Hoodie</p>
+                        <h3>Concrete Mood Pullover</h3>
+                        <p class="product-description">Soft brushed interior, dropped shoulder fit, and understated branding.</p>
+                        <div class="price-row">
+                            <span>$72</span>
+                            <button type="button">Add To Cart</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <span class="product-badge">Limited</span>
+                    <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png" alt="Black streetwear tee layered for everyday wear">
+                    <div class="product-meta">
+                        <p class="product-topline">Boxy Fit</p>
+                        <h3>Night Shift Logo Tee</h3>
+                        <p class="product-description">Dense cotton finish built for layering with wide hems and sharp structure.</p>
+                        <div class="price-row">
+                            <span>$44</span>
+                            <button type="button">Add To Cart</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <span class="product-badge">Restock</span>
+                    <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png" alt="Neutral premium streetwear set">
+                    <div class="product-meta">
+                        <p class="product-topline">Layering Piece</p>
+                        <h3>Bone Tone Everyday Zip</h3>
+                        <p class="product-description">A clean neutral outer layer made to finish off casual fits with ease.</p>
+                        <div class="price-row">
+                            <span>$78</span>
+                            <button type="button">Add To Cart</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
         <section class="newsletter">
-            <div>
-                <h3>JOIN THE COMMUNITY</h3>
-                <p>Get early access to new collections and exclusive offers from the store.</p>
+            <div class="newsletter-copy">
+                <p class="eyebrow">Stay Ahead</p>
+                <h3>Join the community before the next drop lands.</h3>
+                <p>Get early access to limited releases, styling edits, and members-only offers straight from SHNN.</p>
             </div>
             <div class="newsletter-form">
                 <input type="email" placeholder="Enter your email address">
-                <button>JOIN</button>
+                <button type="button">Join Now</button>
             </div>
         </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <h4>Streetz Have No Name</h4>
+            <p>Premium streetwear staples built for movement, confidence, and everyday city energy.</p>
+        </div>
+        <div>
+            <h4>Shop</h4>
+            <ul>
+                <li><a href="shop.html">New Arrivals</a></li>
+                <li><a href="shop.html">Best Sellers</a></li>
+                <li><a href="shop.html">All Products</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Account</h4>
+            <ul>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="signup.html">Create Account</a></li>
+                <li><a href="#">Track Order</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms &amp; Conditions</a></li>
+                <li><a href="#">Shipping &amp; Returns</a></li>
+            </ul>
+        </div>
         <p>&copy; 2026 StreetzHaveNoName</p>
-        <div>
-            <li><a href="">Privacy Policy</a></li>
-        </div>
-        <div>
-            <li><a href="">Terms &amp; Conditions</a></li>
-        </div>
-        <div>
-            <li><a href="">Shipping &amp; Returns</a></li>
-        </div>
     </footer>
 
     <script>

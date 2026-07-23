@@ -9,21 +9,45 @@
 <body>
     <header>
         <nav>
-            <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782752098/ChatGPT_Image_Jun_29_2026_04_53_31_PM_eebw9o.png" alt="SHNN Logo">
-            <h3>SHNN</h3>
+            <a class="brand" href="index.html">
+                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782752098/ChatGPT_Image_Jun_29_2026_04_53_31_PM_eebw9o.png" alt="SHNN Logo">
+                <div>
+                    <span>Streetz Have No Name</span>
+                    <h3>SHNN</h3>
+                </div>
+            </a>
             <button class="menu-toggle" aria-label="Toggle menu">☰</button>
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="shop.html">Shop</a></li>
-                <li><a href="">Collection</a></li>
-                <li><a href="">About</a></li>
+                <li><a class="active" href="login.html">Login</a></li>
+                <li><a class="nav-cta" href="signup.html">Join Now</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <section>
-            <form>
+        <section class="auth-shell">
+            <div class="auth-panel">
+                <p class="auth-badge">Member Access</p>
+                <h2>Step back into your rotation.</h2>
+                <p>Track orders, save your favorite pieces, and get first call on every SHNN drop.</p>
+                <div class="auth-points">
+                    <div>
+                        <strong>Drop Alerts</strong>
+                        <span>Get notified before public launch windows open.</span>
+                    </div>
+                    <div>
+                        <strong>Faster Checkout</strong>
+                        <span>Keep your details saved for quick repeat orders.</span>
+                    </div>
+                    <div>
+                        <strong>Personal Picks</strong>
+                        <span>Build a shortlist of fits worth coming back to.</span>
+                    </div>
+                </div>
+            </div>
+            <form class="auth-form">
                 <h3>Welcome Back</h3>
                 <p>SIGN IN TO CONTINUE</p>
 
@@ -50,7 +74,7 @@
                 <p class="or-divider">───────── OR ─────────</p>
 
                 <div class="btn-full">
-                    <button type="button">Continue With Google</button>
+                    <button class="secondary-button" type="button">Continue With Google</button>
                 </div>
 
                 <p class="form-footer">Don't have an account? <a href="signup.html">Create one</a></p>
@@ -58,11 +82,36 @@
         </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <h4>Streetz Have No Name</h4>
+            <p>Premium streetwear staples built for movement, confidence, and everyday city energy.</p>
+        </div>
+        <div>
+            <h4>Shop</h4>
+            <ul>
+                <li><a href="shop.html">All Products</a></li>
+                <li><a href="shop.html">New Arrivals</a></li>
+                <li><a href="shop.html">Best Sellers</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Account</h4>
+            <ul>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="signup.html">Create Account</a></li>
+                <li><a href="#">Wishlist</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms &amp; Conditions</a></li>
+                <li><a href="#">Shipping &amp; Returns</a></li>
+            </ul>
+        </div>
         <p>&copy; 2026 StreetzHaveNoName</p>
-        <div><li><a href="">Privacy Policy</a></li></div>
-        <div><li><a href="">Terms &amp; Conditions</a></li></div>
-        <div><li><a href="">Shipping &amp; Returns</a></li></div>
     </footer>
 
     <script>

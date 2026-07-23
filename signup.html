@@ -9,21 +9,45 @@
 <body>
     <header>
         <nav>
-            <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782752098/ChatGPT_Image_Jun_29_2026_04_53_31_PM_eebw9o.png" alt="SHNN Logo">
-            <h3>SHNN</h3>
+            <a class="brand" href="index.html">
+                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782752098/ChatGPT_Image_Jun_29_2026_04_53_31_PM_eebw9o.png" alt="SHNN Logo">
+                <div>
+                    <span>Streetz Have No Name</span>
+                    <h3>SHNN</h3>
+                </div>
+            </a>
             <button class="menu-toggle" aria-label="Toggle menu">☰</button>
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="shop.html">Shop</a></li>
-                <li><a href="">Collection</a></li>
-                <li><a href="">About</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a class="nav-cta active" href="signup.html">Join Now</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <section>
-            <form>
+        <section class="auth-shell">
+            <div class="auth-panel">
+                <p class="auth-badge">Create Your Account</p>
+                <h2>Unlock early access to every SHNN release.</h2>
+                <p>Build your profile once and stay ready for limited drops, exclusive edits, and easier checkout.</p>
+                <div class="auth-points">
+                    <div>
+                        <strong>Early Drop Access</strong>
+                        <span>Be first in line when new collections go live.</span>
+                    </div>
+                    <div>
+                        <strong>Saved Preferences</strong>
+                        <span>Keep your size, contact details, and favorites close.</span>
+                    </div>
+                    <div>
+                        <strong>Members Perks</strong>
+                        <span>Receive exclusive offers and curated style updates.</span>
+                    </div>
+                </div>
+            </div>
+            <form class="auth-form">
                 <h3>Join SHNN</h3>
                 <p>CREATE YOUR ACCOUNT</p>
 
@@ -57,7 +81,7 @@
                 <p class="or-divider">───────── OR ─────────</p>
 
                 <div class="btn-full">
-                    <button type="button">Continue With Google</button>
+                    <button class="secondary-button" type="button">Continue With Google</button>
                 </div>
 
                 <p class="form-footer">Already have an account? <a href="login.html">Login</a></p>
@@ -65,11 +89,36 @@
         </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <h4>Streetz Have No Name</h4>
+            <p>Premium streetwear staples built for movement, confidence, and everyday city energy.</p>
+        </div>
+        <div>
+            <h4>Shop</h4>
+            <ul>
+                <li><a href="shop.html">All Products</a></li>
+                <li><a href="shop.html">New Arrivals</a></li>
+                <li><a href="shop.html">Best Sellers</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Account</h4>
+            <ul>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="signup.html">Create Account</a></li>
+                <li><a href="#">Wishlist</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms &amp; Conditions</a></li>
+                <li><a href="#">Shipping &amp; Returns</a></li>
+            </ul>
+        </div>
         <p>&copy; 2026 StreetzHaveNoName</p>
-        <div><li><a href="">Privacy Policy</a></li></div>
-        <div><li><a href="">Terms &amp; Conditions</a></li></div>
-        <div><li><a href="">Shipping &amp; Returns</a></li></div>
     </footer>
 
     <script>

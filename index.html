@@ -9,82 +9,169 @@
 <body>
     <header>
         <nav>
-            <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782752098/ChatGPT_Image_Jun_29_2026_04_53_31_PM_eebw9o.png" alt="SHNN Logo">
-            <h3>SHNN</h3>
+            <a class="brand" href="index.html">
+                <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782752098/ChatGPT_Image_Jun_29_2026_04_53_31_PM_eebw9o.png" alt="SHNN Logo">
+                <div>
+                    <span>Streetz Have No Name</span>
+                    <h3>SHNN</h3>
+                </div>
+            </a>
             <button class="menu-toggle" aria-label="Toggle menu">☰</button>
             <ul>
-                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="index.html">Home</a></li>
                 <li><a href="shop.html">Shop</a></li>
-                <li><a href="">Cart</a></li>
+                <li><a href="#featured">Featured</a></li>
                 <li><a href="login.html">Login</a></li>
-                <li><a href="">About</a></li>
+                <li><a class="nav-cta" href="signup.html">Join Now</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        
         <section>
             <div class="index-hero">
-                
-                <div class="hero-actions">
-                    <h2>Wear The Streets</h2>
-                    <p>Premium streetwear built for those who move through the city on their own terms.</p>
-                    <input type="text" placeholder="Find a product…">
-                    <button>Shop Now</button>
+                <div class="hero-copy">
+                    <p class="eyebrow">New Season / City Uniform</p>
+                    <h1>Wear the streets with intent.</h1>
+                    <p class="hero-lead">Elevated essentials, heavyweight silhouettes, and limited drops built for everyday movement.</p>
+                    <div class="hero-search">
+                        <input type="text" placeholder="Search tees, hoodies, and fresh drops">
+                        <a class="btn-link" href="shop.html">Explore Shop</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <strong>48H</strong>
+                            <span>early access for new releases</span>
+                        </div>
+                        <div class="stat">
+                            <strong>Premium</strong>
+                            <span>heavyweight cotton and clean cuts</span>
+                        </div>
+                        <div class="stat">
+                            <strong>Global</strong>
+                            <span>shipping for every streetwear staple</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-images">
+                    <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png" alt="Model wearing black SHNN streetwear">
+                    <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png" alt="Model wearing cream SHNN streetwear">
                 </div>
             </div>
         </section>
 
-        
-        <section>
-            <h4>Featured Collection</h4>
+        <section class="brand-grid">
+            <article>
+                <p class="eyebrow">Made To Rotate</p>
+                <h3>Staples with statement energy</h3>
+                <p>Minimal branding, strong textures, and silhouettes that layer cleanly across every season.</p>
+            </article>
+            <article>
+                <p class="eyebrow">Limited Runs</p>
+                <h3>Small batch drops only</h3>
+                <p>Each release stays focused, so every piece feels considered instead of mass produced.</p>
+            </article>
+            <article>
+                <p class="eyebrow">Built For Daily Wear</p>
+                <h3>Comfort without losing edge</h3>
+                <p>Soft interiors, durable weight, and fits designed to work from day plans to late nights.</p>
+            </article>
+        </section>
+
+        <section id="featured">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Curated Highlights</p>
+                    <h2>Featured Collection</h2>
+                </div>
+                <a class="section-link" href="shop.html">See All Products</a>
+            </div>
             <div class="featured-grid">
-                <div>
-                    <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png" alt="Featured piece 1">
-                    <button>Add To Cart</button>
-                </div>
-                <div>
-                    <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png" alt="Featured piece 2">
-                    <button>Add To Cart</button>
-                </div>
-                <div>
-                    <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png" alt="Featured piece 3">
-                    <button>Add To Cart</button>
-                </div>
-                <div>
-                    <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png" alt="Featured piece 4">
-                    <button>Add To Cart</button>
-                </div>
+                <article class="feature-card">
+                    <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png" alt="Black graphic tee with oversized fit">
+                    <div class="featured-card-body">
+                        <p class="product-topline">Oversized Tee</p>
+                        <h3>Midnight District Graphic</h3>
+                        <div class="price-row">
+                            <span>$48</span>
+                            <a class="mini-link" href="shop.html">View Drop</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="feature-card">
+                    <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png" alt="Cream hoodie with relaxed fit">
+                    <div class="featured-card-body">
+                        <p class="product-topline">Signature Hoodie</p>
+                        <h3>Bone Tone Essentials</h3>
+                        <div class="price-row">
+                            <span>$72</span>
+                            <a class="mini-link" href="shop.html">View Drop</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="feature-card">
+                    <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597675/ChatGPT_Image_Jun_26_2026_08_39_51_PM_ybwr2u.png" alt="Streetwear t-shirt styled for layered outfit">
+                    <div class="featured-card-body">
+                        <p class="product-topline">Layering Essential</p>
+                        <h3>Night Shift Box Tee</h3>
+                        <div class="price-row">
+                            <span>$44</span>
+                            <a class="mini-link" href="shop.html">View Drop</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="feature-card">
+                    <img src="https://res.cloudinary.com/ddvgdqtb0/image/upload/v1782597672/ChatGPT_Image_Jun_26_2026_08_54_41_PM_1_fyxwrt.png" alt="Neutral streetwear set for daily wear">
+                    <div class="featured-card-body">
+                        <p class="product-topline">Neutral Set</p>
+                        <h3>Concrete Mood Pullover</h3>
+                        <div class="price-row">
+                            <span>$68</span>
+                            <a class="mini-link" href="shop.html">View Drop</a>
+                        </div>
+                    </div>
+                </article>
             </div>
         </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <h4>Streetz Have No Name</h4>
+            <p>Premium streetwear staples built for movement, confidence, and everyday city energy.</p>
+        </div>
         <div>
             <h4>Shop</h4>
-            <li><a href="">All Products</a></li>
-            <li><a href="">New Arrivals</a></li>
-            <li><a href="">Best Sellers</a></li>
-            <li><a href="">Collection</a></li>
+            <ul>
+                <li><a href="shop.html">All Products</a></li>
+                <li><a href="shop.html">New Arrivals</a></li>
+                <li><a href="shop.html">Best Sellers</a></li>
+                <li><a href="shop.html">Collection</a></li>
+            </ul>
         </div>
         <div>
             <h4>Support</h4>
-            <li><a href="">Contact</a></li>
-            <li><a href="">FAQ</a></li>
-            <li><a href="">Shipping</a></li>
-            <li><a href="">Returns</a></li>
+            <ul>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Shipping</a></li>
+                <li><a href="#">Returns</a></li>
+            </ul>
         </div>
         <div>
             <h4>Company</h4>
-            <li><a href="">About</a></li>
-            <li><a href="">Privacy Policy</a></li>
-            <li><a href="">Terms</a></li>
+            <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms</a></li>
+            </ul>
         </div>
         <div>
             <h4>Social</h4>
-            <li><a href="">Instagram</a></li>
-            <li><a href="">TikTok</a></li>
+            <ul>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">TikTok</a></li>
+            </ul>
         </div>
         <p>&copy; 2026 StreetzHaveNoName</p>
     </footer>
